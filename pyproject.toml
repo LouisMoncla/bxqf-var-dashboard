@@ -1,0 +1,14 @@
+[build-system]                 # which tool builds the package
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]                      # the ID card
+name = "var-dashboard"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+# needed to RUN the dashboard
+dependencies = ["streamlit", "pandas", "yfinance", "numpy", "pyarrow", "matplotlib", "scipy", "plotly"]         
+
+[project.optional-dependencies]
+dev = ["pytest"]                  # needed only to DEVELOP it
