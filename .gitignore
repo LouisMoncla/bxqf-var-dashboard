@@ -1,1 +1,9 @@
 # We write here the files we don't push to git
+#Virtual environement
+.venv/
+
+# Cache
+Data/cache/
+__pycache__/
+*.egg-info/
+.pytest_cache/
